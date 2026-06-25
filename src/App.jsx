@@ -2,17 +2,20 @@ import NavBar from "./components/NavBar";
 import HeroSection from "./sections/HeroSection";
 import { ScrollTrigger } from "gsap/all";
 import gsap from "gsap";
-import MessageSection from "./sections/MessageSection";
-import FlavorSection from "./sections/FlavorSection";
-import NutritionSection from "./sections/NutritionSection";
-import BenefitSection from "./sections/BenefitSection";
+import AboutIntroSection from "./sections/AboutIntroSection";
+import FilmPostersSection from "./sections/FilmPostersSection";
+import CompanyStatsSection from "./sections/CompanyStatsSection";
+import GiantTypographySection from "./sections/GiantTypographySection";
+import TeamSection from "./sections/TeamSection";
 import TestimonialSection from "./sections/TestimonialSection";
 import FooterSection from "./sections/FooterSection";
+import UnderConstruction from "./pages/UnderConstruction";
 import { useEffect } from "react";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const App = () => {
+const HomePage = () => {
   useEffect(() => {
     const onLoad = () => ScrollTrigger.refresh();
     if (document.readyState === "complete") {
@@ -27,13 +30,25 @@ const App = () => {
     <main>
       <NavBar />
       <HeroSection />
-      <MessageSection />
-      <FlavorSection />
-      <NutritionSection />
-      <BenefitSection />
+      <AboutIntroSection />
+      <FilmPostersSection />
+      <CompanyStatsSection />
+      <GiantTypographySection />
+      <TeamSection />
       <TestimonialSection />
       <FooterSection />
     </main>
+  );
+};
+
+const App = () => {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/service/:service" element={<UnderConstruction />} />
+      </Routes>
+    </BrowserRouter>
   );
 };
 

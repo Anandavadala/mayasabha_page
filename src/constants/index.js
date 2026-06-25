@@ -2,34 +2,39 @@ const base = import.meta.env.BASE_URL;
 
 const flavorlists = [
   {
-    name: "Chocolate Milk",
-    color: "brown",
-    rotation: "md:rotate-[-8deg] rotate-0",
+    name: "Mypolithan",
+    genre: "Drama · Thriller",
+    year: "2023",
+    img: "images/f1.jpg",
+    rotation: "rotate-[-10deg]",
   },
   {
-    name: "Stawberry Milk",
-    color: "red",
-    rotation: "md:rotate-[8deg] rotate-0",
+    name: "Cut Now",
+    genre: "Action · Crime",
+    year: "2022",
+    img: "images/f2.jpg",
+    rotation: "rotate-[8deg]",
   },
   {
-    name: "Cookies & Cream",
-    color: "blue",
-    rotation: "md:rotate-[-8deg] rotate-0",
+    name: "Radhika",
+    genre: "Romance · Drama",
+    year: "2024",
+    img: "images/f3.jpg",
+    rotation: "rotate-[-6deg]",
   },
   {
-    name: "Peanut Butter Chocolate",
-    color: "orange",
-    rotation: "md:rotate-[8deg] rotate-0",
+    name: "Untitled",
+    genre: "Suspense · Mystery",
+    year: "2025",
+    img: "images/f4.jpg",
+    rotation: "rotate-[10deg]",
   },
   {
-    name: "Vanilla Milkshake",
-    color: "white",
-    rotation: "md:rotate-[-8deg] rotate-0",
-  },
-  {
-    name: "Max Chocolate Milk",
-    color: "black",
-    rotation: "md:rotate-[8deg] rotate-0",
+    name: "The Last Frame",
+    genre: "Documentary",
+    year: "2023",
+    img: "images/f5.jpg",
+    rotation: "rotate-[-8deg]",
   },
 ];
 
@@ -91,4 +96,27 @@ const cards = [
   },
 ];
 
-export { flavorlists, nutrientLists, cards };
+const testimonials = [
+  {
+    text: "I Have Worked With Mayasabha The Past Couple Of Years And Have Purchased 10+ Videos. My Company Is All Across The US And Working With Mayasabha Was Easy.",
+    name: "Adam Quel",
+    company: "Matrix",
+  },
+  {
+    text: "The sheer cinematic quality they delivered was unmatched. Every frame felt like a premium motion picture. They understood our vision perfectly.",
+    name: "Elena Rostova",
+    company: "Vanguard Media",
+  },
+  {
+    text: "From post-production to color grading, the attention to detail is insane. We won three industry awards thanks to their final cut.",
+    name: "Marcus Thorne",
+    company: "Lumiere Studios",
+  },
+  {
+    text: "Mayasabha redefined our brand's visual identity. The turnaround time was incredible given the extremely high production value they provided.",
+    name: "Sarah Jenkins",
+    company: "Oasis Collective",
+  },
+];
+
+export { flavorlists, nutrientLists, cards, testimonials };

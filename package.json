@@ -1,5 +1,5 @@
 {
-  "name": "gsap-awwwards",
+  "name": "mayasbha-page",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -16,6 +16,7 @@
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-responsive": "^10.0.1",
+    "react-router-dom": "^7.14.2",
     "tailwindcss": "^4.1.8"
   },
   "devDependencies": {
